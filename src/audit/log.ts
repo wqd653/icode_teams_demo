@@ -7,6 +7,8 @@ export interface AuditEntry {
   customerNo: string
   traceId: string
   decision: string
+  /** 结果区分（命中/拒绝/降级/非法入参），可选，保持既有审计行兼容。 */
+  outcome?: string
   at: string
 }
 
